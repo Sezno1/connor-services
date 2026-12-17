@@ -36,10 +36,17 @@ header+section{margin-top:22px}
 ol.steps{list-style:none;counter-reset:s;margin-top:12px}
 ol.steps li{counter-increment:s;position:relative;padding:12px 0 12px 48px}
 ol.steps li:before{content:counter(s);position:absolute;left:0;top:12px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;font:600 15px/32px Geist,sans-serif;text-align:center}
+.work{list-style:none;display:grid;gap:16px;margin-top:18px}
+.work a{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.work img{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;object-position:top;border-bottom:1px solid var(--line)}
+.work span{display:block;padding:14px 16px 16px}
+.work b{display:block;font:500 20px/1.25 Newsreader,Georgia,serif}
+.work small{display:block;color:var(--mute);font-size:14px;margin-top:2px}
+.work a:hover b{text-decoration:underline}
 a{color:var(--accent)}
 .contact a.big{display:block;font:500 clamp(22px,5.5vw,30px)/1.3 Newsreader,Georgia,serif;margin:6px 0;word-break:break-word}
 footer{padding:26px 0 48px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
-@media(min-width:720px){body{font-size:18px}.two{grid-template-columns:1fr 1fr}header{padding-top:72px}section{padding:44px 0}}
+@media(min-width:720px){body{font-size:18px}.two{grid-template-columns:1fr 1fr}.work{grid-template-columns:repeat(3,1fr)}header{padding-top:72px}section{padding:44px 0}}
 </style>
 </head>
 <body>
@@ -61,7 +68,7 @@ footer{padding:26px 0 48px;color:var(--mute);font-size:14px;border-top:1px solid
     </div>
     <div class="card">
       <h3>A tool you run</h3>
-      <p>I can build you a website you update yourself from your phone: change your hours, specials or events in a simple sheet and the site updates. I build on free tools, so you pay no subscriptions.</p>
+      <p>I can build you a website you update from your phone. Change your hours, specials or events in a sheet, and the site updates. No subscriptions.</p>
     </div>
   </div>
   <p class="note">I'll quote the build, one-time. Monthly upkeep is optional.</p>
@@ -92,7 +99,13 @@ footer{padding:26px 0 48px;color:var(--mute);font-size:14px;border-top:1px solid
 
 <section>
   <h2>My work</h2>
-  <p>I run the Instagram account for my parents' shop: <a href="https://www.instagram.com/rmcfashlandor">instagram.com/rmcfashlandor</a>.</p>
+  <p>Three sample websites for made-up local businesses.</p>
+  <ul class="work">
+    <li><a href="https://sezno1.github.io/example-cafe/"><img src="work/example-cafe.jpg" alt="Example café website: Madrone &amp; Rye" width="760" height="380" loading="lazy"><span><b>Café</b><small>Menu with prices, this week's special, hours</small></span></a></li>
+    <li><a href="https://sezno1.github.io/example-salon/"><img src="work/example-salon.jpg" alt="Example hair salon website: Linden &amp; Loom" width="760" height="380" loading="lazy"><span><b>Hair salon</b><small>Service menu, stylists, booking</small></span></a></li>
+    <li><a href="https://sezno1.github.io/example-bike-shop/"><img src="work/example-bike-shop.jpg" alt="Example bike shop website: Cinder Cone Cycle Works" width="760" height="380" loading="lazy"><span><b>Bike shop</b><small>Repair prices, rentals, today's hours</small></span></a></li>
+  </ul>
+  <p class="note">I also run the Instagram account for my parents' shop: <a href="https://www.instagram.com/rmcfashlandor">instagram.com/rmcfashlandor</a>.</p>
 </section>
 
 <section class="contact">
